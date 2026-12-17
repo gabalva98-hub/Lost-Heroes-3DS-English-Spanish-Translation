@@ -1,0 +1,1 @@
+# Lost-Heroes-3DS-English-Spanish-Translation
